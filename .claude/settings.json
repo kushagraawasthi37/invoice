@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(gcloud version 2>&1)",
+      "PowerShell(node scripts/set-storage-cors.js 2>&1)"
+    ]
+  }
+}

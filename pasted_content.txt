@@ -1,0 +1,111 @@
+Saas
+
+PROMPT1
+I already have a working invoice + billing system built for a Fiverr client.
+
+It currently supports:
+
+* Invoice creation with custom fields
+* Hour calculation (15-min increments)
+* PDF generation (recreated, not template-based)
+* Payment Request page
+* Dashboard + settings
+
+The system is currently single-user and likely uses local storage.
+
+⸻
+
+Goal
+
+I want to upgrade this existing system (NOT rebuild) into a scalable SaaS product.
+
+⸻
+
+What we are building
+
+1. Multi-user system (each user has isolated data)
+2. Cloud-based database (persistent storage)
+3. NDIS-compliant invoice system (Australia only for now)
+4. Proper PDF generation using original templates (not recreated PDFs)
+5. SaaS-ready architecture for future scaling
+
+⸻
+
+IMPORTANT:
+
+* Always build on top of the existing system
+* Avoid unnecessary complexity
+* Focus on practical implementation
+
+I will now give you the next task.   EXTRA PROMPT this zip file has all the docs and folders ,contains a folder called handoff which is specially designed to tell u what to do next ...u dont have to do evcerything thats mentioned there in one go , start with task 1 and move on serial wise and pause and tell me once the task is done ask for my approval before moving on.
+
+PROMPT 3
+
+You are continuing development of a production SaaS product.
+
+Context:
+We have already built a working Invoice SaaS system with:
+- Auth (currently Manus OAuth)
+- Dashboard, invoice creation, settings
+- Backend (DB schema, API endpoints)
+- Multi-user structure started
+- Invoice generation (currently flawed)
+- System intended for NDIS providers (Australia) and global expansion later
+
+Goal:
+Turn this into a sellable, deployable SaaS product.
+
+Current critical issues (must fix before anything else):
+1. Database migrations not applied
+   - paymentRequests, emailLogs, auditLogs exist in schema but not in DB
+   - Generate and run proper SQL migrations
+
+2. Email system is incorrect
+   - Emails go to app owner instead of actual client
+   - Replace with real transactional email system (Resend preferred)
+   - Emails must send to invoice recipient dynamically
+
+3. No billing system
+   - Integrate Stripe
+   - Add:
+     - Pricing plans
+     - Checkout flow
+     - Webhook to manage subscription status
+     - Restrict app usage based on subscription
+
+4. Auth is not production-ready
+   - Replace Manus OAuth with real auth
+   - Use Auth.js or Clerk
+   - Support:
+     - Email/password OR magic link
+     - Secure sessions
+
+5. Legal requirements missing
+   - Add:
+     - Privacy Policy page
+     - Terms of Service page
+   - These must be accessible publicly
+
+Execution rules:
+- DO NOT rebuild the system
+- DO NOT add unnecessary features
+- Work step-by-step in priority order
+- Ensure each step is fully working before moving forward
+
+Now execute ONLY the following steps:
+
+STEP 1:
+- Generate and apply database migrations for missing tables
+
+STEP 2:
+- Replace email system with Resend
+- Ensure emails go to correct client email from invoice form
+
+STEP 3:
+- Implement Stripe billing
+- Add basic plan (e.g. free vs paid)
+- Gate access (users without subscription cannot create unlimited invoices)
+
+DO NOT proceed beyond Step 3 until complete.
+
+After completing, stop and wait for next instruction.

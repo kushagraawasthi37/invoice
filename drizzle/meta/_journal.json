@@ -1,0 +1,27 @@
+{
+  "version": "7",
+  "dialect": "mysql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "5",
+      "when": 1779018382154,
+      "tag": "0000_even_bromley",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "5",
+      "when": 1779019960677,
+      "tag": "0001_abnormal_payback",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "5",
+      "when": 1779138368214,
+      "tag": "0002_married_dorian_gray",
+      "breakpoints": true
+    }
+  ]
+}
