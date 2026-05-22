@@ -9,7 +9,7 @@ dist
 build
 coverage
 .env
-
+.project-config.json
 *.md
 
 *.ts
